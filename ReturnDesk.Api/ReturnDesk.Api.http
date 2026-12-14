@@ -1,0 +1,6 @@
+@ReturnDesk.Api_HostAddress = http://localhost:5038
+
+GET {{ReturnDesk.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
